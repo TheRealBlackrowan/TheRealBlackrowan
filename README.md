@@ -5,7 +5,7 @@ I build **free tools, games, and mods** for the hobbies and communities I love �
 I mostly work on **tabletop RPGs** and **Fallout 4**, but honestly I'll build whatever grabs me. I care about things that run offline, respect your privacy, and keep your data on *your* machine.
 
 #### 🛠️ What I'm building
-- **⚔ [Archive of Legends](https://github.com/TheRealBlackrowan/archiveoflegends)** — a free, offline character & campaign keeper for tabletop RPGs. Your whole shelf of legends, your rulebooks, your campaigns — in one place, on your computer.
+- **⚔ [Archive of Legends](https://github.com/TheRealBlackrowan/archiveoflegends)** — a free, offline character & campaign keeper for tabletop RPGs. Your whole shelf of legends(characters), your rulebooks, your campaigns — in one place, on your computer.
 - **🤖 E.C.H.O.** — a free, non-combat companion mod for Fallout 4 (headed to Nexus).
 - …and more on the way.
 
