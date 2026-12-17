@@ -10,7 +10,7 @@ Windows apps for working with AI, built to be safe at work and easy for IT to de
 - **🔄 [Claude Account Switcher](https://github.com/blackrowan-studio/claude-account-switcher)** — switch the Claude desktop app between work and personal accounts in seconds.
 
 #### 🛠️ What I'm building
-- **⚔ [Archive of Legends](https://github.com/TheRealBlackrowan/archiveoflegends)** — a free, offline character & campaign keeper for tabletop RPGs. Your whole shelf of legends(characters), your rulebooks, your campaigns — in one place, on your computer.
+- **⚔ Archive of Legends** *(coming soon)* — a free, offline character & campaign keeper for tabletop RPGs. Your whole shelf of legends(characters), your rulebooks, your campaigns — in one place, on your computer.
 - **🤖 E.C.H.O.** — a free, non-combat companion mod for Fallout 4 (headed to Nexus).
 - …and more on the way.
 
